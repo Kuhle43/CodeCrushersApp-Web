@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="vv_black">#0b0b0b</color>
+    <color name="vv_dark">#111827</color>
+    <color name="vv_silver">#BFC7CC</color>
+    <color name="vv_yellow">#FFD400</color>
+    <color name="vv_blue">#00A3FF</color>
+
+    <color name="vv_primary_background">@color/vv_black</color>
+    <color name="vv_card_background">@color/vv_dark</color>
+    <color name="vv_primary_text">@color/vv_silver</color>
+    <color name="vv_accent_cta">@color/vv_yellow</color>
+    <color name="vv_accent_electric">@color/vv_blue</color>
+    <color name="status_alert">#FF4136</color>
+    <color name="status_submitted">#FF8800</color>    <color name="status_pending">#0099CC</color>      <color name="status_approved">#669900</color>     </resources>

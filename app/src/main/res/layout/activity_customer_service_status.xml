@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/vv_primary_background" tools:context=".CustomerServiceStatusActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:gravity="center_horizontal">
+
+        <TextView
+            android:id="@+id/customer_job_status_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Your Service Status"
+            android:textSize="28sp"
+            android:textColor="@color/vv_silver" android:fontFamily="sans-serif-black"
+            android:gravity="center"
+            android:layout_marginBottom="32dp"
+            android:layout_marginTop="24dp"/>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="8dp"
+            app:cardElevation="4dp"
+            app:cardBackgroundColor="@color/vv_card_background"> <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/service_type_text_view"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Service: Loading..."
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/vv_silver" android:layout_marginBottom="8dp"
+                tools:text="Service: Solar Energy System Maintenance"/>
+
+            <TextView
+                android:id="@+id/job_status_textview"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Status: Assigned"
+                android:textSize="16sp"
+                android:textColor="@color/status_approved" android:fontFamily="sans-serif-medium"
+                android:layout_marginBottom="8dp"
+                tools:text="Status: Technician is on the way"/>
+
+            <TextView
+                android:id="@+id/technician_name_display"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Technician: Not Assigned"
+                android:textSize="16sp"
+                android:textColor="@color/vv_silver" android:layout_marginBottom="16dp"
+                tools:text="Technician: Jane Smith"/>
+
+        </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <Button
+            android:id="@+id/contact_technician_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Contact Technician"
+            android:textSize="18sp"
+            android:textColor="@color/vv_dark" android:backgroundTint="@color/vv_accent_electric" android:padding="12dp"
+            android:layout_marginTop="24dp"
+            android:elevation="4dp"
+            android:textAllCaps="false"/>
+
+    </LinearLayout>
+</ScrollView>

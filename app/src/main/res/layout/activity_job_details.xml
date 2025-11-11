@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/vv_primary_background"
+    tools:context=".JobDetailsActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp">
+
+            <Button
+                android:id="@+id/button_detail_back"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:text="Back"
+                android:backgroundTint="@color/vv_accent_electric"
+                android:textColor="@color/vv_dark" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:text="Job Details"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="@color/vv_silver" />
+        </RelativeLayout>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="8dp"
+            app:cardElevation="4dp"
+            app:cardBackgroundColor="@color/vv_card_background">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="12dp">
+
+                <TextView
+                    android:id="@+id/job_id_text_view"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/vv_silver"
+                    tools:text="Job ID: J-20250928-12345" />
+
+                <TextView
+                    android:id="@+id/job_status_text_view"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:textSize="18sp"
+                    android:textStyle="italic"
+                    android:textColor="@color/status_pending"
+                    tools:text="Status: Pending" />
+
+                <TextView
+                    android:id="@+id/text_view_booking_date"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:textSize="16sp"
+                    android:textColor="@color/vv_silver"
+                    tools:text="Booked: Nov 06, 2025 @ 10:30" />
+
+                <TextView
+                    android:id="@+id/job_date_text_view"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:textSize="16sp"
+                    android:textColor="@color/vv_silver"
+                    tools:text="Scheduled Date: 2025-10-10" />
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="8dp"
+            app:cardElevation="4dp"
+            app:cardBackgroundColor="@color/vv_card_background">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="12dp">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Service Information"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/vv_silver" />
+                <TextView
+                    android:id="@+id/service_type_text_view"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:textSize="16sp"
+                    android:textColor="@color/vv_silver"
+                    tools:text="Service Type: Emergency Electrical Repair" />
+
+                <TextView
+                    android:id="@+id/job_description_text_view"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:textSize="16sp"
+                    android:textColor="@color/vv_silver"
+                    tools:text="Description: Customer reports total power outage in the kitchen area after heavy rain." />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="8dp"
+            app:cardElevation="4dp"
+            app:cardBackgroundColor="@color/vv_card_background">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="12dp">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Customer &amp; Location"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/vv_silver" />
+                <TextView
+                    android:id="@+id/customer_name_text_view"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:textSize="16sp"
+                    android:textColor="@color/vv_silver"
+                    tools:text="Name: Alice Johnson" />
+
+                <TextView
+                    android:id="@+id/customer_address_text_view"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:textSize="16sp"
+                    android:textColor="@color/vv_silver"
+                    tools:text="Address: 123 Main St, Springfield" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Actions"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"
+            android:textColor="@color/vv_silver" />
+        <Button
+            android:id="@+id/contact_customer_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Contact Customer (Chat)"
+            android:layout_marginBottom="8dp"
+            android:backgroundTint="@color/vv_accent_electric"
+            android:textColor="@color/vv_dark"/>
+
+        <Button
+            android:id="@+id/mark_in_progress_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Mark Job In Progress"
+            android:layout_marginBottom="8dp"
+            android:visibility="gone"
+            tools:visibility="visible"
+            android:backgroundTint="@color/vv_accent_cta"
+            android:textColor="@color/vv_dark"/>
+
+        <Button
+            android:id="@+id/mark_completed_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Mark Job Completed"
+            android:visibility="gone"
+            tools:visibility="visible"
+            android:backgroundTint="@color/status_approved"
+            android:textColor="@color/vv_dark"/>
+
+    </LinearLayout>
+</ScrollView>

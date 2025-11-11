@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="16dp"
+    android:background="@color/vv_primary_background" tools:context=".ServiceStatusActivity">
+
+    <TextView
+        android:id="@+id/service_status_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="My Service Status"
+        android:textSize="28sp"
+        android:textColor="@color/vv_silver" android:fontFamily="sans-serif-black"
+        android:gravity="center"
+        android:layout_marginBottom="32dp"
+        android:layout_marginTop="24dp"/>
+
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        android:text="Available Services Overview"
+        android:textSize="18sp"
+        android:textColor="@color/vv_dark" android:background="@color/vv_accent_electric" android:padding="12dp"
+        android:layout_marginTop="16dp"
+        android:elevation="8dp"
+        android:fontFamily="sans-serif-medium"
+        android:textAllCaps="false"
+        android:minHeight="56dp"
+        android:gravity="center" />
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp"
+        app:cardCornerRadius="8dp"
+        app:cardElevation="4dp"
+        app:cardBackgroundColor="@color/vv_card_background"> <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="• Solar Energy Systems"
+            android:textSize="16sp"
+            android:textColor="@color/vv_silver" android:layout_marginBottom="4dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="• Electrical Installations"
+            android:textSize="16sp"
+            android:textColor="@color/vv_silver" android:layout_marginBottom="4dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="• House Wiring"
+            android:textSize="16sp"
+            android:textColor="@color/vv_silver" android:layout_marginBottom="4dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="• Maintenance and Repairs"
+            android:textSize="16sp"
+            android:textColor="@color/vv_silver" android:layout_marginBottom="4dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="• Industrial and Domestic Installations"
+            android:textSize="16sp"
+            android:textColor="@color/vv_silver" android:layout_marginBottom="4dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="• Single , Three Phase Connections"
+            android:textSize="16sp"
+            android:textColor="@color/vv_silver"/> </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="My Booked Services"
+        android:textSize="18sp"
+        android:textColor="@color/vv_dark" android:background="@color/vv_accent_electric" android:padding="12dp"
+        android:layout_marginTop="16dp"
+        android:elevation="8dp"
+        android:fontFamily="sans-serif-medium"
+        android:textAllCaps="false"
+        android:minHeight="56dp"
+        android:gravity="center" />
+
+
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/service_status_recyclerview"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:scrollbars="vertical"
+        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+        tools:listitem="@layout/service_status_item" />
+
+    <Button
+        android:id="@+id/back_to_dashboard_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Back"
+        android:textColor="@color/vv_dark" android:textSize="18sp"
+        android:backgroundTint="@color/vv_accent_electric" android:paddingVertical="14dp"
+        android:layout_marginBottom="16dp"
+        android:minHeight="56dp" />
+
+</LinearLayout>

@@ -1,0 +1,19 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/customer_dashboard"
+        android:title="Dashboard"
+        android:icon="@drawable/ic_dashboard" />
+    <item
+        android:id="@+id/book_service"
+        android:title="Book Service"
+        android:icon="@drawable/ic_book_service" />
+    <item
+        android:id="@+id/service_status"
+        android:title="Service Status"
+        android:icon="@drawable/ic_service_status" />
+    <item
+        android:id="@+id/profile"
+        android:title="Profile"
+        android:icon="@drawable/ic_profile" />
+</menu>

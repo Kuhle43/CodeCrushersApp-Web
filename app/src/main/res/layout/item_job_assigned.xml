@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"  android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="8dp"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="2dp"
+    app:cardBackgroundColor="@color/vv_card_background"> <LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/text_job_id"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Job ID: VVE12345"
+        android:textStyle="bold"
+        android:textSize="14sp"
+        android:textColor="@color/vv_silver" android:layout_marginBottom="4dp"/>
+
+    <TextView
+        android:id="@+id/text_job_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Service Request Title"
+        android:textSize="18sp"
+        android:textColor="@color/vv_silver" android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/text_job_location"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Location: 123 Main St"
+        android:textSize="14sp"
+        android:textColor="@color/vv_silver" android:layout_marginBottom="4dp"/>
+
+    <TextView
+        android:id="@+id/text_job_description"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Description of the work needed..."
+        android:maxLines="2"
+        android:ellipsize="end"
+        android:textSize="14sp"
+        android:textColor="@color/vv_silver" android:alpha="0.7"
+        android:layout_marginBottom="12dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="end|center_vertical">
+
+        <TextView
+            android:id="@+id/text_job_status"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:text="Status: Pending"
+            android:textSize="14sp"
+            android:textStyle="italic"
+            android:textColor="@color/status_pending"/> <Button
+        android:id="@+id/button_job_action"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Start Job"
+        android:textSize="14sp"
+        android:backgroundTint="@color/vv_accent_cta" android:textColor="@color/vv_dark"/> </LinearLayout>
+</LinearLayout>
+</androidx.cardview.widget.CardView>

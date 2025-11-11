@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="4dp"
+    app:cardBackgroundColor="@color/vv_card_background"> <LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/text_user_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@color/vv_silver" android:layout_marginBottom="4dp"
+        tools:text="Name: Jane Doe" />
+
+    <TextView
+        android:id="@+id/text_user_email"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="14sp"
+        android:textColor="@color/vv_silver" android:alpha="0.7"
+        android:layout_marginBottom="4dp"
+        tools:text="Email: jane@example.com" />
+
+    <TextView
+        android:id="@+id/text_user_role"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="14sp"
+        android:textColor="@color/vv_silver" tools:text="Role: technician" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="12dp">
+
+        <Button
+            android:id="@+id/button_edit_user"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Edit Role"
+            android:layout_marginEnd="8dp"
+            android:backgroundTint="@color/vv_accent_electric" android:textColor="@color/vv_dark" /> <Button
+        android:id="@+id/button_toggle_status"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        tools:text="Deactivate"
+        android:backgroundTint="@color/status_alert" android:textColor="@color/vv_dark" /> </LinearLayout>
+</LinearLayout>
+</androidx.cardview.widget.CardView>

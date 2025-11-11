@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".BookNowActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:background="@color/vv_primary_background">
+
+        <TextView
+            android:id="@+id/page_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Book a Service"
+            android:textSize="24sp"
+            android:textColor="@color/vv_silver"
+            android:fontFamily="sans-serif-medium"
+            android:gravity="center"
+            android:padding="16dp" />
+
+        <TextView
+            android:id="@+id/description"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Please fill out the form below to book a service. We will get back to you as soon as possible."
+            android:textSize="16sp"
+            android:textColor="@color/vv_silver"
+            android:paddingBottom="16dp"
+            android:gravity="center" />
+
+        <TextView
+            android:id="@+id/name_label"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Name:"
+            android:textSize="16sp"
+            android:textColor="@color/vv_silver"
+            android:paddingBottom="8dp" />
+
+        <EditText
+            android:id="@+id/name_input"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter your name"
+            android:textSize="16sp"
+            android:padding="12dp"
+            android:background="@drawable/edit_text_background"
+            android:inputType="textPersonName"
+            android:minHeight="48dp"
+            android:textColor="@color/vv_dark" android:textColorHint="@color/black"/>
+
+        <TextView
+            android:id="@+id/email_label"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Email:"
+            android:textSize="16sp"
+            android:textColor="@color/vv_silver"
+            android:paddingTop="16dp"
+            android:paddingBottom="8dp" />
+
+        <EditText
+            android:id="@+id/email_input"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter your email"
+            android:textSize="16sp"
+            android:padding="12dp"
+            android:background="@drawable/edit_text_background"
+            android:inputType="textEmailAddress"
+            android:minHeight="48dp"
+            android:textColor="@color/vv_dark" android:textColorHint="@color/black"/>
+
+        <TextView
+            android:id="@+id/location_label"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Location/Address:"
+            android:textSize="16sp"
+            android:textColor="@color/vv_silver"
+            android:paddingTop="16dp"
+            android:paddingBottom="8dp" />
+
+        <EditText
+            android:id="@+id/location_input"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter service address"
+            android:textSize="16sp"
+            android:padding="12dp"
+            android:background="@drawable/edit_text_background"
+            android:inputType="textPostalAddress"
+            android:minHeight="48dp"
+            android:textColor="@color/vv_dark" android:textColorHint="@color/black"/>
+
+        <TextView
+            android:id="@+id/service_label"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Service:"
+            android:textSize="16sp"
+            android:textColor="@color/vv_silver"
+            android:paddingTop="16dp"
+            android:paddingBottom="8dp" />
+
+        <Spinner
+            android:id="@+id/service_spinner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:padding="12dp"
+            android:background="@drawable/edit_text_background" />
+
+        <TextView
+            android:id="@+id/date_label"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Selected Date:"
+            android:textSize="16sp"
+            android:textColor="@color/vv_silver"
+            android:paddingTop="16dp"
+            android:paddingBottom="8dp" />
+
+        <TextView
+            android:id="@+id/date_display_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tap to select a date"
+            android:textSize="18sp"
+            android:padding="12dp"
+            android:background="@drawable/edit_text_background"
+            android:textColor="@color/vv_dark" android:textColorHint="@color/vv_silver"/>
+
+        <Button
+            android:id="@+id/select_date_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="@color/vv_accent_cta"
+            android:text="SELECT DATE"
+            android:textColor="@color/vv_dark"
+            android:minHeight="56dp" />
+
+        <TextView
+            android:id="@+id/message_label"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Description/Details:"
+            android:textSize="16sp"
+            android:textColor="@color/vv_silver"
+            android:paddingTop="16dp"
+            android:paddingBottom="8dp" />
+
+        <EditText
+            android:id="@+id/description_input"
+            android:layout_width="match_parent"
+            android:layout_height="100dp"
+            android:hint="Describe the issue or service needed (required)"
+            android:textSize="16sp"
+            android:padding="12dp"
+            android:background="@drawable/edit_text_background"
+            android:gravity="top|start"
+            android:inputType="textMultiLine"
+            android:textColor="@color/vv_dark" android:textColorHint="@color/black"/>
+
+        <Button
+            android:id="@+id/submit_booking_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:backgroundTint="@color/vv_accent_cta"
+            android:paddingVertical="14dp"
+            android:text="Submit Booking"
+            android:textColor="@color/vv_dark"
+            android:textSize="18sp"
+            android:minHeight="56dp" />
+
+        <Button
+            android:id="@+id/back_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="@color/vv_dark"
+            android:paddingVertical="14dp"
+            android:text="Back"
+            android:textColor="@color/vv_silver"
+            android:textSize="18sp"
+            android:minHeight="56dp" />
+
+        <TextView
+            android:id="@+id/booking_confirmation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Your booking has been submitted successfully. We will contact you shortly."
+            android:textSize="16sp"
+            android:textColor="@color/status_approved"
+            android:gravity="center"
+            android:paddingTop="24dp"
+            android:visibility="gone" />
+
+    </LinearLayout>
+</ScrollView>

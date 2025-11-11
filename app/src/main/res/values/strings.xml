@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">vendavalleyengineering</string>
+    <string-array name="service_options">
+        <item>Solar Energy Systems</item>
+        <item>Electrical Installations</item>
+        <item>House Wiring</item>
+        <item>Maintenance and Repairs</item>
+        <item>Industrial and Domestic Installations</item>
+        <item>Single Phase &amp; Three Phase Connections</item>
+    </string-array>
+
+</resources>

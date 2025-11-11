@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@color/vv_primary_background" tools:context=".ReportIssueActivity">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Report a Technical Issue"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:paddingBottom="16dp"
+        android:textColor="@color/vv_silver" /> <TextView
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Issue Title:"
+    android:paddingTop="8dp"
+    android:textColor="@color/vv_silver" /> <EditText
+    android:id="@+id/issue_title_input"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:hint="e.g., Damaged tool, system bug, safety concern"
+    android:inputType="textCapSentences"
+    android:minHeight="48dp"
+    android:textColor="@color/vv_silver" android:textColorHint="@color/vv_silver" android:background="@color/vv_card_background" android:padding="8dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Detailed Description:"
+        android:paddingTop="16dp"
+        android:textColor="@color/vv_silver" /> <EditText
+    android:id="@+id/issue_description_input"
+    android:layout_width="match_parent"
+    android:layout_height="150dp"
+    android:hint="Provide details including location, job ID, and immediate actions taken."
+    android:inputType="textMultiLine"
+    android:gravity="top|start"
+    android:padding="8dp"
+    android:textColor="@color/vv_silver" android:textColorHint="@color/vv_silver" android:background="@color/vv_card_background" /> <Button
+    android:id="@+id/submit_issue_button"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Submit Issue Report"
+    android:layout_marginTop="24dp"
+    android:backgroundTint="@color/vv_accent_cta" android:textColor="@color/vv_dark" />
+
+    <Button
+        android:id="@+id/back_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Back"
+        android:layout_marginTop="8dp"
+        android:backgroundTint="@color/vv_accent_electric" android:textColor="@color/vv_dark" />
+
+</LinearLayout>

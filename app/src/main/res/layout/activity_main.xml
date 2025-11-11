@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:background="@color/vv_primary_background"
+    android:padding="16dp"
+    tools:context=".MainActivity">
+
+    <ImageView
+        android:id="@+id/loading_logo_image_view"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" android:src="@drawable/venda_valley_engineering_logo"
+        android:scaleType="fitCenter"
+        android:adjustViewBounds="true"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="32dp"
+        android:contentDescription="venda valley engineering logo"
+         /> <TextView
+    android:id="@+id/loading_slogan_text_view"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Powering Tomorrow,Today,Electrifying Excellence"
+    android:textSize="22sp"
+    android:textColor="@color/vv_silver"
+    android:fontFamily="sans-serif-medium"
+    android:gravity="center"
+    android:paddingLeft="24dp"
+    android:paddingRight="24dp"
+    android:layout_marginBottom="24dp" />
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginBottom="16dp">
+
+        <Button
+            android:id="@+id/button_login"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Login"
+            android:textColor="@color/vv_dark"
+            android:textSize="16sp"
+            android:textAllCaps="false"
+            android:backgroundTint="@color/vv_accent_electric" android:layout_marginEnd="8dp" />
+
+        <Button
+            android:id="@+id/button_signup"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Sign Up"
+            android:textColor="@color/vv_dark"
+            android:textSize="16sp"
+            android:textAllCaps="false"
+            android:backgroundTint="@color/vv_accent_electric" android:layout_marginStart="8dp" />
+    </LinearLayout>
+
+
+</LinearLayout>

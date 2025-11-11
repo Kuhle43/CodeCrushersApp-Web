@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/vv_primary_background" tools:context=".AboutUsActivity">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/vv_dark" android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"
+        app:popupTheme="@style/ThemeOverlay.AppCompat.Light">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Venda Valley Engineering"
+            android:textSize="18sp"
+            android:textColor="@color/vv_silver" android:padding="12dp"
+            android:layout_gravity="center"
+            android:layout_marginTop="16dp"
+            android:textAllCaps="false" />
+    </androidx.appcompat.widget.Toolbar>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/welcome_text_view"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="16dp"
+                android:background="@color/vv_accent_electric" android:padding="12dp"
+                android:text="Welcome to Venda Valley Engineering"
+                android:textAllCaps="false"
+                android:textColor="@color/vv_dark"  android:textSize="24dp" />
+
+            <TextView
+                android:id="@+id/intro_text_view"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Your trusted partner for electrical solutions.  We offer a wide range of services to meet your needs."
+                android:textSize="18sp"
+                android:textColor="@color/vv_silver" android:gravity="center"
+                android:paddingBottom="24dp"/>
+
+
+            <TextView
+                android:id="@+id/about_us_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="About Us"
+                android:textSize="18sp"
+                android:textColor="@color/vv_dark" android:background="@color/vv_accent_electric" android:padding="12dp"
+                android:layout_gravity="center"
+                android:layout_marginTop="16dp"
+                android:textAllCaps="false" />
+
+            <TextView
+                android:id="@+id/about_us_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Venda Valley Engineering is a leading provider of electrical engineering solutions. We are committed to providing high-quality services and exceeding customer expectations."
+                android:textSize="18sp"
+                android:textColor="@color/vv_silver" android:gravity="center"
+                android:paddingBottom="24dp"/>
+
+            <TextView
+                android:id="@+id/contact_us_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Contact Us"
+                android:textSize="18sp"
+                android:textColor="@color/vv_dark" android:background="@color/vv_accent_electric" android:padding="12dp"
+                android:layout_gravity="center"
+                android:layout_marginTop="16dp"
+                android:textAllCaps="false" />
+
+            <TextView
+                android:id="@+id/contact_us_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Email: info@vendavalleyengineering.com\nPhone: +27 12 345 6789"
+                android:textSize="18sp"
+                android:textColor="@color/vv_silver" android:gravity="center"
+                android:paddingBottom="24dp"/>
+
+
+
+        </LinearLayout>
+    </ScrollView>
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottom_navigation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/vv_dark" app:menu="@menu/bottom_navigation_menu"
+        app:itemIconTint="@color/vv_accent_electric" app:itemTextColor="@color/vv_silver"/> </LinearLayout>

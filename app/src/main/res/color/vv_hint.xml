@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:tools="http://schemas.android.com/tools" xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:color="@color/vv_accent_electric" android:state_pressed="true" />
+
+    <item android:color="@color/vv_hint" tools:ignore="ResourceCycle" />
+
+</selector>

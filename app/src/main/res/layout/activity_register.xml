@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:background="@color/vv_primary_background" android:padding="16dp"
+        tools:context=".RegisterActivity">
+
+        <ImageView
+            android:id="@+id/logo_image_view_register"
+            android:layout_width="wrap_content"
+            android:layout_height="180dp"
+            android:src="@drawable/venda_valley_engineering_logo"
+            android:scaleType="fitCenter"
+            android:adjustViewBounds="true"
+            android:layout_gravity="center_horizontal"
+            android:paddingBottom="24dp"
+            /> <TextView
+        android:id="@+id/title_text_view_register"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="24dp"
+        android:text="Create Your Account"
+        android:textSize="18sp"
+        android:textColor="@color/vv_dark" android:background="@color/vv_accent_electric" android:padding="12dp"
+        android:layout_marginTop="16dp"
+        android:elevation="8dp"
+        android:fontFamily="sans-serif-medium"
+        android:textAllCaps="false"
+        android:minHeight="56dp"
+        android:gravity="center" />
+
+
+        <EditText
+            android:id="@+id/name_edit_text_register"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Full Name"
+            android:inputType="textPersonName"
+            android:textSize="18sp"
+            android:textColor="@color/black" android:textColorHint="@color/black" android:padding="12dp"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/edit_text_background"
+            android:minHeight="48dp" />
+
+        <EditText
+            android:id="@+id/email_edit_text_register"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Email"
+            android:inputType="textEmailAddress"
+            android:textSize="18sp"
+            android:textColor="@color/black" android:textColorHint="@color/black" android:padding="12dp"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/edit_text_background"
+            android:minHeight="48dp" />
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:hintEnabled="false"
+            app:passwordToggleEnabled="true"
+            app:passwordToggleTint="@color/black"> <EditText
+            android:id="@+id/password_edit_text_register"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Password"
+            android:inputType="textPassword"
+            android:textSize="18sp"
+            android:textColor="@color/black" android:textColorHint="@color/black" android:padding="12dp"
+            android:background="@drawable/edit_text_background"
+            android:minHeight="48dp" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            app:hintEnabled="false"
+            app:passwordToggleEnabled="true"
+            app:passwordToggleTint="@color/black"> <EditText
+            android:id="@+id/confirm_password_edit_text_register"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Confirm Password"
+            android:inputType="textPassword"
+            android:textSize="18sp"
+            android:textColor="@color/black" android:textColorHint="@color/black" android:padding="12dp"
+            android:background="@drawable/edit_text_background"
+            android:minHeight="48dp" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <Button
+            android:id="@+id/register_button_register"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Register"
+            android:textSize="18sp"
+            android:textColor="@color/vv_dark" android:backgroundTint="@color/vv_accent_cta" android:padding="12dp"
+            android:elevation="8dp"
+            android:fontFamily="sans-serif-medium"
+            android:textAllCaps="false"
+            android:minHeight="56dp" />
+
+        <TextView
+            android:id="@+id/login_text_view_register"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Already have an account? Log in"
+            android:textSize="16sp"
+            android:textColor="@color/vv_silver" android:gravity="center"
+            android:paddingTop="24dp"
+            android:fontFamily="sans-serif" />
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/vv_primary_background"
+    tools:context=".AdminDashboardActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:text="Admin Dashboard"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:textColor="@color/vv_silver"/>
+
+            <ImageButton
+                android:id="@+id/profile_icon"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_alignParentEnd="true"
+                android:scaleType="fitCenter"
+                android:padding="8dp"
+                android:src="@drawable/ic_profile"
+                android:background="@drawable/button_gradient"
+                android:contentDescription="Profile"
+                app:tint="@color/white" />
+        </RelativeLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="System Overview"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/vv_silver"
+            android:layout_marginBottom="12dp"/>
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="2"
+            android:rowCount="2"
+            android:alignmentMode="alignMargins"
+            android:columnOrderPreserved="false">
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:layout_rowWeight="1"
+                android:layout_margin="8dp"
+                app:cardCornerRadius="8dp"
+                app:cardElevation="4dp"
+                app:cardBackgroundColor="@color/vv_card_background">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:padding="16dp"
+                    android:gravity="center">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Total Bookings"
+                        android:textSize="16sp"
+                        android:textColor="@color/vv_silver"/>
+                    <TextView
+                        android:id="@+id/total_bookings_text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textSize="24sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/vv_accent_cta"
+                        android:layout_marginTop="4dp"
+                        tools:text="150" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:layout_rowWeight="1"
+                android:layout_margin="8dp"
+                app:cardCornerRadius="8dp"
+                app:cardElevation="4dp"
+                app:cardBackgroundColor="@color/vv_card_background">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:padding="16dp"
+                    android:gravity="center">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Pending Jobs"
+                        android:textSize="16sp"
+                        android:textColor="@color/vv_silver"/>
+                    <TextView
+                        android:id="@+id/pending_jobs_text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textSize="24sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/status_submitted"
+                        android:layout_marginTop="4dp"
+                        tools:text="12" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:layout_rowWeight="1"
+                android:layout_margin="8dp"
+                app:cardCornerRadius="8dp"
+                app:cardElevation="4dp"
+                app:cardBackgroundColor="@color/vv_card_background">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:padding="16dp"
+                    android:gravity="center"
+                    tools:ignore="ExtraText">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Technicians Online"
+                        android:textSize="16sp"
+                        android:textColor="@color/vv_silver"/>
+                    <TextView
+                        android:id="@+id/technicians_online_text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:textSize="24sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/status_approved"
+                        android:layout_marginTop="4dp"
+                        tools:text="8" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+        </GridLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginVertical="20dp"
+            android:background="@color/vv_silver" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Management Actions"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/vv_silver"
+            android:layout_marginBottom="12dp"/>
+
+        <Button
+            android:id="@+id/view_all_bookings_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="View All Bookings"
+            android:backgroundTint="@color/vv_accent_cta"
+            android:textColor="@color/vv_dark"
+            android:layout_marginBottom="10dp"/>
+
+        <Button
+            android:id="@+id/assign_jobs_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Assign Pending Jobs"
+            android:layout_marginBottom="10dp"
+            android:backgroundTint="@color/vv_accent_electric"
+            android:textColor="@color/vv_dark"/>
+
+        <Button
+            android:id="@+id/manage_users_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Manage Users &amp; Roles"
+            android:layout_marginBottom="10dp"
+            android:backgroundTint="@color/vv_dark"
+            android:textColor="@color/vv_silver"/>
+
+        <Button
+            android:id="@+id/view_reports_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Review Technician Reports"
+            android:backgroundTint="@color/vv_accent_electric"
+            android:textColor="@color/vv_dark"
+            android:layout_marginBottom="20dp"/> <Button
+        android:id="@+id/logout_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Logout"
+        android:backgroundTint="@color/vv_dark"
+        android:textColor="@color/vv_silver"
+        android:textSize="18sp" />
+
+    </LinearLayout>
+</ScrollView>

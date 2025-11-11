@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "651587110969",
+    "project_id": "venda-valley-engineering",
+    "storage_bucket": "venda-valley-engineering.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:651587110969:android:c705c7ffe5ba4b366e25e8",
+        "android_client_info": {
+          "package_name": "com.example.vendavalleyengineering"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyATNQgrsgPc0CVDga1Y8mODUAGualgK8xg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

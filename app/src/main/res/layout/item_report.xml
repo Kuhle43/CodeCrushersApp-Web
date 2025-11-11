@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="8dp"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="2dp"
+    app:cardBackgroundColor="@color/vv_card_background"> <LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="4dp">
+
+        <TextView
+            android:id="@+id/text_report_id"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            tools:text="Report ID: IR001"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:textColor="@color/vv_silver" /> <TextView
+        android:id="@+id/text_report_status"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        tools:text="Status: Pending"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="@color/status_pending" /> </LinearLayout>
+
+    <TextView
+        android:id="@+id/text_report_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        tools:text="Title: Broken Equipment in Van 3"
+        android:textSize="18sp"
+        android:textColor="@color/vv_silver" android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/text_reporter_info"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        tools:text="Reported by: T-007"
+        android:textSize="14sp"
+        android:textColor="@color/vv_silver" /> <TextView
+    android:id="@+id/submitted_date"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    tools:text="Submitted: 2024-09-25"
+    android:textSize="14sp"
+    android:textColor="@color/vv_silver" android:alpha="0.7"
+    android:layout_marginBottom="12dp"/>
+    <Button
+        android:id="@+id/report_details_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="View Details"
+        android:textSize="14sp"
+        android:minHeight="40dp"
+        android:backgroundTint="@color/vv_accent_electric" android:textColor="@color/vv_dark" /> </LinearLayout>
+</androidx.cardview.widget.CardView>

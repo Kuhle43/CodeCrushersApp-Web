@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/vv_primary_background" tools:context=".ReportDetailActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp">
+
+            <Button
+                android:id="@+id/button_report_back"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:text="Back"
+                android:backgroundTint="@color/vv_accent_electric" android:textColor="@color/vv_dark" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:text="Report Review"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="@color/vv_silver" /> </RelativeLayout>
+
+        <TextView
+            android:id="@+id/detail_report_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:paddingBottom="8dp"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@color/vv_silver" tools:text="Job Completion Report" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="2dp"
+            android:background="@color/vv_card_background" /> <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingVertical="12dp">
+
+        <TextView
+            android:id="@+id/detail_job_id"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="16sp"
+            android:textColor="@color/vv_silver" tools:text="Job ID: J00123" />
+
+        <TextView
+            android:id="@+id/detail_technician_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="16sp"
+            android:layout_marginTop="4dp"
+            android:textColor="@color/vv_silver" tools:text="Technician: Alice Smith" />
+
+        <TextView
+            android:id="@+id/detail_submitted_date"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="16sp"
+            android:layout_marginTop="4dp"
+            android:textColor="@color/vv_silver" tools:text="Submitted: Sep 28, 2025 10:30" />
+    </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="2dp"
+            android:background="@color/vv_card_background" /> <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Report Content"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@color/vv_silver" /> <TextView
+        android:id="@+id/detail_report_summary"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:minHeight="100dp"
+        android:background="@color/vv_card_background" android:padding="12dp"
+        android:textSize="16sp"
+        android:textColor="@color/vv_silver" tools:text="The fault was traced to a worn capacitor in the main power unit. Capacitor replaced and fully tested. All system checks passed. Job is completed." />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Review Status"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/vv_silver" /> <TextView
+        android:id="@+id/detail_report_status"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:textSize="18sp"
+        android:textStyle="italic"
+        android:textColor="@color/status_pending" tools:text="Status: Submitted" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="2dp"
+            android:layout_marginTop="16dp"
+            android:background="@color/vv_card_background" /> <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Admin Action"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@color/vv_silver" /> <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="8dp">
+
+        <Button
+            android:id="@+id/button_approve_report"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginEnd="8dp"
+            android:text="Approve"
+            android:backgroundTint="@color/status_approved" android:textColor="@color/vv_dark"
+            android:visibility="gone"
+            tools:visibility="visible" />
+
+        <Button
+            android:id="@+id/button_reject_report"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="8dp"
+            android:text="Reject"
+            android:backgroundTint="@color/status_alert" android:textColor="@color/vv_dark"
+            android:visibility="gone"
+            tools:visibility="visible" />
+    </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
